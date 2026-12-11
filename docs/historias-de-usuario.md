@@ -1,0 +1,9 @@
+# Historias de usuario del MVP de PetCare
+
+| HU | Historia | Criterios de aceptación | Requisito |
+|----|----------|-------------------------|-----------|
+| HU-01 | Como **usuario**, quiero registrarme e iniciar sesión como propietario o como proveedor, para acceder solo a las funciones de mi rol. | Correo válido, contraseña de mínimo 8 caracteres y teléfono de 10 dígitos. Si el rol elegido no coincide con la cuenta, el sistema lo indica. La contraseña se guarda como resumen SHA-256. | RF-01, RNF-02 |
+| HU-02 | Como **propietario**, quiero registrar los datos básicos de mis mascotas, para vincularlas a las solicitudes de cita. | Dado que inicié sesión como propietario, cuando completo nombre, especie y edad y presiono "Guardar mascota", la mascota aparece en mi perfil. No se permiten dos mascotas con el mismo nombre. | RF-02 |
+| HU-03 | Como **propietario**, quiero ver el catálogo de proveedores filtrado por categoría, para encontrar rápido el servicio que necesito. | Filtros por Veterinaria, Peluquería, Vacunación y Paseo; búsqueda por nombre, barrio o servicio sin importar tildes; orden por cercanía o calificación; respuesta menor a 2 s. | RF-03, RNF-01 |
+| HU-04 | Como **propietario**, quiero seleccionar un horario disponible en el perfil de un proveedor, para programar un servicio para mi mascota. | Dado que estoy en la ficha del proveedor, cuando elijo servicio, mascota, fecha y hora válidas y hago clic en "Confirmar reserva", la cita queda en estado "Pendiente" y el horario deja de estar disponible. No se puede agendar en domingos ni en fechas u horas pasadas. | RF-04 |
+| HU-05 | Como **proveedor**, quiero aceptar o rechazar las solicitudes que recibo, para organizar mi agenda. | El proveedor ve las solicitudes de su negocio con contadores por estado y puede aceptarlas o rechazarlas. El propietario puede cancelar mientras la cita esté pendiente. Una cita cancelada o rechazada libera el horario. | RF-04 |
